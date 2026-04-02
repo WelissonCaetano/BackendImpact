@@ -9,7 +9,7 @@
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
 	<groupId>com.sensore.agro.grupo3back</groupId>
-	<artifactId>agro-sensor</artifactId>
+	<artifactId>agro-sensores</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
 	<name/>
 	<description/>
